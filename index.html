@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المحمدي للمشويات | AL MOHAMEDY GRILLS</title>
+<meta name="description" content="المحمدي للمشويات: مشويات على الفحم، كفتة وكباب وفراخ وريش ضاني بطعم أصيل.">
+<meta name="theme-color" content="#0c0a08">
+<meta property="og:title" content="المحمدي للمشويات"><meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading">
+<div id="loader"><div class="flame">🔥</div><p>المحمدي للمشويات</p></div>
+
+<header id="nav">
+  <a class="brand" href="#home" aria-label="المحمدي للمشويات"><img data-ci="logo" src="img/logo.jpg" alt="المحمدي للمشويات"></a>
+  <nav id="links">
+    <a href="#home">الرئيسية</a><a href="#menu">قائمة الطعام</a><a href="#offers">العروض</a>
+    <a href="#about">من نحن</a><a href="#gallery">المعرض</a><a href="#contact">اتصل بنا</a>
+  </nav>
+  <button class="btn-book" data-book><svg viewBox="0 0 32 32"><path d="M4 22h24M6 22a10 10 0 0 1 20 0M16 8v3M13 8h6"/></svg>احجز الآن</button>
+  <button id="burger" aria-label="القائمة"><i></i><i></i><i></i></button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-slides" data-parallax="0.2">
+    <img class="sl on" data-ci="heroImage" src="img/heroA.jpg" alt="كفتة وكباب مشوي على صينية سوداء" fetchpriority="high">
+  </div>
+  <div class="hero-shade"></div>
+  <canvas id="fire"></canvas>
+  <canvas id="smoke"></canvas>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1><span class="big" data-c="heroTitle">المحمدي</span><span class="sub"><i></i><span data-c="heroSub">للمشويات</span><i></i></span></h1>
+      <p class="tag" data-c="tagline">طعم أصيل .. بجودة عالية</p>
+      <div class="cta"><a href="#menu" class="btn">اكتشف قائمتنا <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><button class="btn btn-ghost" data-order>اطلب الآن</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="wrap grid4">
+    <div class="feat reveal"><svg viewBox="0 0 48 48"><circle cx="30" cy="34" r="5"/><circle cx="10" cy="34" r="5"/><path d="M10 34h6l6-14h8l4 14M24 20l-4-6h-5M32 20h8"/></svg><h3 data-cf="0">خدمة توصيل سريعة</h3></div>
+    <div class="feat reveal"><svg viewBox="0 0 48 48"><path d="M14 30a8 8 0 0 1-1-15 9 9 0 0 1 22 0 8 8 0 0 1-1 15v8H14z"/><path d="M14 33h20"/></svg><h3 data-cf="1">أيدي شيف محترفين</h3></div>
+    <div class="feat reveal"><svg viewBox="0 0 48 48"><path d="M24 4l5 4 6-1 2 6 6 3-2 6 3 6-6 3-1 6-6 1-5 4-5-4-6-1-1-6-6-3 3-6-2-6 6-3 2-6 6 1z"/><path d="M16 24l6 6 11-12"/></svg><h3 data-cf="2">جودة مضمونة</h3></div>
+    <div class="feat reveal"><svg viewBox="0 0 48 48"><path d="M24 3c3 8-7 9-7 18a7 7 0 0 0 14 0c0-3-1-5-3-8 6 3 9 8 9 14a13 13 0 0 1-26 0C11 17 22 13 24 3z"/><path d="M6 44h36M10 40h28"/></svg><h3 data-cf="3">مشويات على الفحم</h3></div>
+  </div>
+</section>
+
+<section id="dishes" class="dishes">
+  <div class="wrap">
+    <h2 class="title deco reveal"><svg class="sk" viewBox="0 0 40 20"><path d="M2 18L30 4M8 20l28-14"/><circle cx="14" cy="13" r="3"/><circle cx="21" cy="9" r="3"/></svg><span data-c="dishesTitle">أطباقنا الشهية</span><svg class="sk" viewBox="0 0 40 20"><path d="M2 18L30 4M8 20l28-14"/><circle cx="14" cy="13" r="3"/><circle cx="21" cy="9" r="3"/></svg></h2>
+    <div class="dish-row" id="dishRow">
+      <a class="dcard reveal" data-go="lamb" href="#menu"><img src="img/ribs.jpg" alt="ريش ضاني" loading="lazy"><span class="pill">ريش ضاني<i><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></i></span></a>
+      <a class="dcard reveal" data-go="kofta" href="#menu"><img src="img/kofta.jpg" alt="كفتة مشوية" loading="lazy"><span class="pill">كفتة مشوية<i><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></i></span></a>
+      <a class="dcard reveal" data-go="mixed" href="#menu"><img src="img/mixed.jpg" alt="مشكل مشويات" loading="lazy"><span class="pill">مشكل مشويات<i><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></i></span></a>
+      <a class="dcard reveal" data-go="chicken" href="#menu"><img src="img/chicken.jpg" alt="فراخ مشوية" loading="lazy"><span class="pill">فراخ مشوية<i><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></i></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-img reveal"><img data-ci="aboutImage" src="img/about.jpg" alt="أجواء المطعم والشواية" loading="lazy"><img class="sign" data-ci="logo" src="img/logo.jpg" alt=""></div>
+    <div class="about-txt reveal">
+      <h2 class="title deco"><span data-c="aboutTitle">من نحن</span></h2>
+      <p data-c="aboutText">في المحمدي للمشويات نحرص على تقديم أشهى الأطباق بأعلى معايير الجودة، مع أجواء عائلية مميزة وخدمة راقية ترضي جميع عملائنا.</p>
+      <a href="#gallery" class="btn btn-ghost">تعرف علينا أكثر</a>
+    </div>
+    <div class="about-chef reveal"><img data-ci="aboutChefImage" src="img/chefart.jpg" alt="شيف المحمدي" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap">
+    <h2 class="title reveal"><span data-c="menuTitle">قائمة الطعام</span></h2>
+    <div id="tabs" class="tabs"></div>
+    <div id="items" class="cards"></div>
+  </div>
+</section>
+
+<section id="offers" class="offers">
+  <div class="wrap">
+    <h2 class="title reveal"><span data-c="offersTitle">عروض المحمدي</span></h2>
+    <div id="offerList" class="offer-list"></div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <div class="wrap">
+    <h2 class="title reveal"><span data-c="galleryTitle">معرض الصور</span></h2>
+    <div id="galleryGrid" class="gal-grid"></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2 class="title left"><span data-c="contactTitle">احجز واطلب</span></h2>
+      <ul class="info">
+        <li><b>الهاتف:</b> <span data-site="phone"></span></li>
+        <li><b>العنوان:</b> <span data-site="address"></span></li>
+        <li><b>المواعيد:</b> <span data-site="hours"></span></li>
+      </ul>
+      <div class="quick">
+        <button class="btn" data-book>احجز طاولة</button>
+        <a class="btn btn-ghost" data-wa href="#">اطلب عبر واتساب</a>
+        <a class="btn btn-ghost" data-tel href="#">اتصل بنا</a>
+      </div>
+      <div id="map" class="map"></div>
+    </div>
+    <form id="bookForm" class="card reveal">
+      <h3>حجز طاولة</h3>
+      <input name="name" placeholder="الاسم" required>
+      <input name="phone" placeholder="رقم الموبايل" inputmode="tel" required>
+      <div class="row"><input name="date" type="date" required><input name="time" type="time" required></div>
+      <input name="guests" type="number" min="1" placeholder="عدد الأفراد" required>
+      <textarea name="note" maxlength="300" placeholder="ملاحظات (اختياري)"></textarea>
+      <button class="btn" type="submit">أرسل الحجز</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="social"><a data-soc="youtube" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M10 9l5 3-5 3z"/></svg></a><a data-soc="tiktok" href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></svg></a><a data-soc="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a><a data-soc="facebook" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></div>
+    <div class="faddr"><b data-c="footerAddrTitle">فرعنا الرئيسي</b><span data-site="address"></span></div>
+    <div class="fphone"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><small data-c="footerPhoneLabel">للطلب والاستفسار</small><b dir="ltr" data-site="phone"></b></div></div>
+    <button class="big-book" data-book><svg viewBox="0 0 32 32"><path d="M4 22h24M6 22a10 10 0 0 1 20 0M16 8v3M13 8h6"/></svg>احجز الآن</button>
+  </div>
+  <div class="wrap foot2"><div class="flinks"><a href="#home">الرئيسية</a><a href="#menu">القائمة</a><a href="#offers">العروض</a><a href="#about">من نحن</a><a href="#gallery">المعرض</a><a href="#contact">اتصل بنا</a></div><p class="copy">© <span id="yr"></span> <span data-c="copyright">المحمدي للمشويات. جميع الحقوق محفوظة.</span></p></div>
+</footer>
+
+<button id="cartBtn" class="cart-fab" aria-label="الطلب">طلبي <b id="cartCount">0</b></button>
+<aside id="cart"><div class="cart-head"><h3>طلبي</h3><button id="cartClose" aria-label="إغلاق">✕</button></div>
+  <div id="cartItems"></div>
+  <div class="cart-form"><input id="cName" placeholder="الاسم" maxlength="60" autocomplete="name"><input id="cPhone" placeholder="رقم الموبايل" inputmode="tel" maxlength="20" autocomplete="tel"><input id="cAddr" placeholder="العنوان بالتفصيل" maxlength="200" autocomplete="street-address"></div>
+  <textarea id="cartNote" maxlength="300" placeholder="ملاحظات على الطلب"></textarea>
+  <button class="btn" id="cartSend">إرسال الطلب</button></aside>
+<div id="shade"></div>
+<div id="toast"></div>
+<div id="lightbox"><button aria-label="إغلاق">✕</button><img alt=""></div>
+
+<script src="data/config.js"></script><script src="data/menu.js"></script><script src="js/boot.js"></script>
+</body></html>
