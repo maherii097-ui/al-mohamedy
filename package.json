@@ -1,0 +1,9 @@
+{
+  "name": "al-mohamedy-grills",
+  "version": "1.0.0",
+  "description": "موقع ولوحة تحكم المحمدي للمشويات",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/unpack.js && node server/server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "pg": "^8.13.0" }
+}
